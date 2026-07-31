@@ -33,7 +33,7 @@ def _load_sample() -> dict:
 def index() -> Response:
     sample = _load_sample()
     vm = build_view_model(sample["records"])
-    vm["account"] = "jean@imbue.com"
+    vm["account"] = "you@example.com"
     page = (ASSETS / "page.html").read_text()
     injected = page.replace(
         "window.__DATA__ || {go_away:[],keep:[],totals:{}}",
